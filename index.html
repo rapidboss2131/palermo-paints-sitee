@@ -144,10 +144,10 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
   @media(max-width:900px){.hero .hero-sticky{display:flex;flex-direction:column;justify-content:flex-start;gap:14px}.hero-copy{text-align:center}.hero-copy h1{font-size:clamp(3.2rem,8vw,5.4rem)}.hero-copy .hero-actions{justify-content:center}.hero-copy .stats{justify-content:center}.hero-before-after{width:94%;max-height:38vh}}
   @media(max-width:700px){.hero .hero-sticky{top:72px;height:calc(100svh - 82px);min-height:0;justify-content:flex-start;gap:13px;padding:8px 0 12px}.hero-copy{text-align:center}.hero-copy h1{font-size:clamp(2.8rem,12vw,4.4rem);margin:10px 0 7px}.hero-copy h2{font-size:.95rem}.hero-copy p{font-size:.78rem;line-height:1.45;margin:8px auto 10px}.hero-copy .hero-actions{gap:7px}.hero-copy .hero-actions .btn{font-size:.64rem;padding:9px 11px}.hero-copy .stats{display:none}.hero-before-after{width:100%;aspect-ratio:16/10;max-height:35svh;border-radius:16px}}
 
-  /* V10: shorten the scroll runway so the next section follows the before/after effect closely */
-  .hero{min-height:112vh!important}
-  @media(max-width:900px){.hero{min-height:112vh!important}}
-  @media(max-width:700px){.hero{min-height:118vh!important}}
+  /* V11: remove the excess scroll runway after the before/after visual */
+  .hero{min-height:calc(100vh - 72px)!important}
+  @media(max-width:900px){.hero{min-height:calc(100svh - 64px)!important}}
+  @media(max-width:700px){.hero{min-height:calc(100svh - 56px)!important}}
 
   /* V9: compact before/after visual; keep its proportions without stretching */
   .hero .hero-sticky{gap:14px!important;padding-bottom:10px!important}
