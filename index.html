@@ -105,6 +105,30 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
   :focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
   @media(max-width:700px){.hero{padding:78px 0 48px}.stats{gap:0;padding:15px 4px}.stats>div{padding:2px 8px;font-size:.72rem}.stats strong{font-size:1.35rem}.price-card{padding:24px}.portfolio-tools{gap:12px}.portfolio-filters{gap:7px}.portfolio-filter{font-size:.68rem;padding:8px 10px}}
   @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+  /* Scroll-driven before / after hero transformation */
+  .hero{min-height:148vh;padding:0 0 0;overflow:clip}
+  .hero .hero-sticky{position:sticky;top:88px;height:calc(100vh - 105px);min-height:610px;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:clamp(28px,4vw,64px);padding-top:18px;padding-bottom:24px}
+  .hero-copy{text-align:left;min-width:0;position:relative;z-index:2}
+  .hero-copy h1{font-size:clamp(3.8rem,7vw,7.4rem);line-height:.84;margin:22px 0 18px}
+  .hero-copy h2{font-size:clamp(1.05rem,2vw,1.55rem);line-height:1.2}
+  .hero-copy p{margin:18px 0 24px;max-width:560px}
+  .hero-copy .hero-actions{justify-content:flex-start}
+  .hero-copy .stats{justify-content:flex-start;margin:34px 0 0;max-width:560px}
+  .hero-before-after{position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;border-radius:22px;border:1px solid #ffffff35;background:#101018;box-shadow:0 25px 70px #0009,0 0 42px #ff3b8620;isolation:isolate}
+  .hero-before-after:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid #ffffff14;border-radius:inherit;background:linear-gradient(135deg,#ff3b8610,transparent 45%,#39e5f510)}
+  .hero-before-after img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;display:block}
+  .hero-after-wrap{position:absolute;inset:0;width:var(--reveal,0%);overflow:hidden}
+  .hero-after-wrap img{width:var(--panel-width,100%);max-width:none;object-fit:cover;object-position:center}
+  .ba-label{position:absolute;top:15px;z-index:3;padding:7px 12px;border-radius:99px;background:#090910c9;border:1px solid #ffffff35;font-size:.68rem;font-weight:900;letter-spacing:.16em;backdrop-filter:blur(8px)}
+  .ba-before{left:15px;color:#fff}.ba-after{right:15px;color:var(--cyan);border-color:#39e5f577}
+  .ba-line{position:absolute;z-index:4;top:0;bottom:0;left:var(--reveal,0%);width:2px;background:#fff;box-shadow:0 0 14px #39e5f5,0 0 28px #ff3b86;transform:translateX(-1px)}
+  .ba-line:after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--pink),#8d55f1,var(--cyan));border:2px solid white;color:white;font-size:18px;box-shadow:0 0 22px #39e5f580}
+  .ba-hint{position:absolute;z-index:3;bottom:14px;left:50%;transform:translateX(-50%);white-space:nowrap;color:#fff;background:#090910c9;border:1px solid #ffffff30;border-radius:99px;padding:7px 13px;font-size:.62rem;font-weight:900;letter-spacing:.13em;backdrop-filter:blur(8px)}
+  .ba-hint span{color:var(--cyan);margin-left:7px}
+  @media(max-width:900px){.hero{min-height:140vh}.hero .hero-sticky{grid-template-columns:1fr 1fr;gap:22px}.hero-copy h1{font-size:clamp(3.1rem,7vw,5rem)}.hero-copy .stats{gap:0}.hero-copy .stats>div{padding:2px 9px}.hero-copy .stats strong{font-size:1.3rem}}
+  @media(max-width:700px){.hero{min-height:150vh;padding:0}.hero .hero-sticky{top:72px;height:calc(100svh - 82px);min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:18px;padding-top:8px;padding-bottom:16px}.hero-copy{text-align:center}.hero-copy .eyebrow{font-size:.62rem}.hero-copy h1{font-size:clamp(3rem,13vw,5rem);margin:14px 0 10px}.hero-copy h2{font-size:1rem}.hero-copy p{font-size:.83rem;line-height:1.55;margin:10px auto 14px}.hero-copy .hero-actions{justify-content:center;gap:8px}.hero-copy .hero-actions .btn{font-size:.68rem;padding:10px 13px}.hero-copy .stats{display:none}.hero-before-after{aspect-ratio:16/10;max-height:34svh;border-radius:16px}.ba-label{top:9px;padding:5px 9px;font-size:.58rem}.ba-before{left:9px}.ba-after{right:9px}.ba-hint{bottom:8px;font-size:.52rem;padding:6px 10px}}
+  @media(prefers-reduced-motion:reduce){.hero{min-height:100vh}.hero-after-wrap{width:100%!important}.ba-line{display:none}}
   </style>
 </head>
 <body>
@@ -114,7 +138,7 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
   <div class="navright"><a class="btn primary small" href="#kapcsolat">AJÁNLATKÉRÉS ↗</a><button class="hamb" id="hamb" aria-label="Menü">☰</button></div>
 </div></header>
 <main>
-<section class="hero grid-bg" id="home"><div class="wrap"><div class="eyebrow">Egyedi megjelenés. Saját stílus.</div><h1 class="display gradient">PALERMO PAINTS</h1><h2 class="display">A TE AUTÓD. A TE SZABÁLYAID.</h2><p>Egyedi autódekoráció és matricázás, kompromisszumok nélkül. A letisztult céges megjelenéstől az igazán feltűnő, személyre szabott dizájnig.</p><div class="hero-actions"><a class="btn primary" href="#referenciak">MUNKÁINK MEGNÉZÉSE ↗</a><a class="btn" href="#kapcsolat">EGYEDI AJÁNLATOT KÉREK</a></div><div class="stats"><div><strong>100%</strong>Egyedi tervezés</div><div><strong>Prémium</strong>Alapanyagok</div><div><strong>Rád szabva</strong>Minden projekt</div></div></div></section>
+<section class="hero grid-bg" id="home"><div class="wrap hero-sticky"><div class="hero-copy"><div class="eyebrow">Egyedi megjelenés. Saját stílus.</div><h1 class="display gradient">PALERMO PAINTS</h1><h2 class="display">A TE AUTÓD. A TE SZABÁLYAID.</h2><p>Egyedi autódekoráció és matricázás, kompromisszumok nélkül. A letisztult céges megjelenéstől az igazán feltűnő, személyre szabott dizájnig.</p><div class="hero-actions"><a class="btn primary" href="#referenciak">MUNKÁINK MEGNÉZÉSE ↗</a><a class="btn" href="#kapcsolat">EGYEDI AJÁNLATOT KÉREK</a></div><div class="stats"><div><strong>100%</strong>Egyedi tervezés</div><div><strong>Prémium</strong>Alapanyagok</div><div><strong>Rád szabva</strong>Minden projekt</div></div></div><div class="hero-before-after" id="heroBeforeAfter" aria-label="Autó matricázás előtte és utána"><img class="hero-before" src="assets/hero-before.webp" alt="A jármű matricázás előtt"><div class="hero-after-wrap" id="heroAfterWrap"><img src="assets/hero-after.webp" alt="A jármű egyedi matricázás után"></div><span class="ba-label ba-before">ELŐTTE</span><span class="ba-label ba-after">UTÁNA</span><span class="ba-line" id="heroBaLine"></span><span class="ba-hint">GÖRGESS A VÁLTOZÁSHOZ <span>↓</span></span></div></div></section>
 <section id="discord-aktivitas" style="padding:18px 0 30px"><div class="wrap"><div class="discord-panel"><div class="discord-head"><h3>Discord aktivitás</h3><span class="discord-live" id="discordLive">● KAPCSOLÓDÁS</span></div><div class="discord-activity"><div class="discord-game-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h4m-2-2v4m7-1h.01M18 10h.01"/><path d="M7 6h10a4 4 0 0 1 3.9 3.1l1 4.5a2.5 2.5 0 0 1-4.1 2.4l-2.2-1.8H8.4l-2.2 1.8a2.5 2.5 0 0 1-4.1-2.4l1-4.5A4 4 0 0 1 7 6Z"/></svg></div><div class="discord-game-copy"><small id="activityType">Discord-tevékenység</small><strong id="activityName">Adatok betöltése…</strong><p id="activityDetails">Várakozás a Discordra</p><p id="activityState"></p></div></div><span class="discord-updated" id="activityUpdated"></span></div></div></section>
 <section id="munkak"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Amit már megalkottunk</div><h2 class="display">KIEMELT <span class="gradient">MUNKÁINK</span></h2></div><p>Minden autó egy új vászon. Nézd meg néhány látványosabb koncepciónkat és korábbi munkánkat.</p></div>
 <div class="work-shell"><div class="work-grid" id="workGrid">
@@ -254,5 +278,9 @@ document.addEventListener('click', async (event) => {
     setTimeout(() => { button.innerHTML = original; }, 1600);
   }
 });
+</script>
+
+<script>
+(()=>{const section=document.getElementById('home'),panel=document.getElementById('heroBeforeAfter');if(!section||!panel)return;const update=()=>{const r=section.getBoundingClientRect(),travel=Math.max(1,section.offsetHeight-innerHeight),progress=Math.min(1,Math.max(0,-r.top/travel));panel.style.setProperty('--reveal',(progress*100).toFixed(2)+'%');panel.style.setProperty('--panel-width',panel.clientWidth+'px');};update();window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);})();
 </script>
 </body></html>
