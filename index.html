@@ -238,6 +238,20 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
   .footlinks .admin-entry:hover{color:#fff;border-color:#e83e91;background:#e83e9112}
 </style>
 
+<style id="palermo-layout-slider-final-fix">
+/* Keep hero content and the Discord card in normal document flow. */
+#home.hero{min-height:0!important;height:auto!important;padding:104px 0 28px!important;overflow:visible!important}
+#home .hero-sticky{position:relative!important;top:auto!important;height:auto!important;min-height:0!important;margin:0 auto!important;padding:0!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;gap:18px!important}
+#home .hero-copy{width:100%;flex:none}
+#home .hero-before-after{position:relative!important;display:block!important;flex:0 1 auto!important;width:min(780px,100%)!important;max-height:none!important;aspect-ratio:16/9!important;margin:0 auto!important;overflow:hidden!important;touch-action:pan-y!important;clip-path:inset(0 round 20px)}
+#home .hero-after-wrap{position:absolute!important;left:0!important;top:0!important;bottom:0!important;max-width:100%!important;overflow:hidden!important}
+#home .hero-after-wrap img{position:absolute!important;left:0!important;top:0!important;width:var(--panel-width,100%)!important;height:100%!important;max-width:none!important}
+#home .ba-line{left:var(--line-position,50%)!important;pointer-events:none!important}
+#home .hero-service-strip{position:relative!important;width:min(780px,100%)!important;margin:0 auto!important;flex:none!important}
+#discord-aktivitas{position:relative!important;padding:26px 0 42px!important;margin:0!important;clear:both!important}
+#discord-aktivitas .discord-panel{width:min(650px,100%);margin:0 auto!important}
+@media(max-width:700px){#home.hero{padding:82px 0 22px!important}#home .hero-sticky{gap:14px!important}#home .hero-before-after{width:100%!important;aspect-ratio:16/10!important;border-radius:16px!important}#discord-aktivitas{padding:22px 0 34px!important}}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="wrap nav">
@@ -423,38 +437,28 @@ document.addEventListener('click', async (event) => {
 </script>
 
 <script id="hero-scroll-transform">
-(()=> {
-  const section=document.getElementById('home');
+(()=>{
   const panel=document.getElementById('heroBeforeAfter');
   const reveal=document.getElementById('heroAfterWrap');
   const line=document.getElementById('heroBaLine');
-  if(!section||!panel||!reveal||!line)return;
-  let dragging=false,manualValue=null;
-  const clamp=(v)=>Math.max(0,Math.min(100,v));
+  if(!panel||!reveal||!line)return;
+  let dragging=false;
+  const clamp=(v,min=0,max=100)=>Math.max(min,Math.min(max,v));
   const setValue=(value)=>{
     const pct=clamp(value);
     reveal.style.width=pct+'%';
-    panel.style.setProperty('--reveal',pct+'%');
     panel.style.setProperty('--panel-width',panel.clientWidth+'px');
-    line.style.left=pct+'%';
+    panel.style.setProperty('--line-position',clamp(pct,4,96)+'%');
   };
   const setFromPointer=(event)=>{
     const rect=panel.getBoundingClientRect();
     if(!rect.width)return;
-    manualValue=clamp(((event.clientX-rect.left)/rect.width)*100);
-    setValue(manualValue);
-  };
-  const update=()=>{
-    panel.style.setProperty('--panel-width',panel.clientWidth+'px');
-    if(dragging||manualValue!==null)return;
-    const r=section.getBoundingClientRect();
-    const travel=Math.max(1,section.offsetHeight-window.innerHeight);
-    setValue(clamp((-r.top/travel)*100));
+    setValue(((event.clientX-rect.left)/rect.width)*100);
   };
   panel.addEventListener('pointerdown',(event)=>{
     if(event.pointerType==='mouse'&&event.button!==0)return;
-    dragging=true;manualValue=null;
-    if(panel.setPointerCapture)panel.setPointerCapture(event.pointerId);
+    dragging=true;
+    panel.setPointerCapture?.(event.pointerId);
     setFromPointer(event);
   });
   panel.addEventListener('pointermove',(event)=>{if(dragging)setFromPointer(event);});
@@ -462,10 +466,8 @@ document.addEventListener('click', async (event) => {
   panel.addEventListener('pointerup',stop);
   panel.addEventListener('pointercancel',stop);
   panel.addEventListener('lostpointercapture',stop);
-  window.addEventListener('scroll',update,{passive:true});
-  window.addEventListener('resize',update);
-  if('ResizeObserver'in window)new ResizeObserver(update).observe(panel);
-  update();
+  if('ResizeObserver'in window)new ResizeObserver(()=>setValue(50)).observe(panel);
+  setValue(50);
 })();
 </script>
 
