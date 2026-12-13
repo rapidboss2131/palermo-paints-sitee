@@ -439,20 +439,67 @@ document.addEventListener('click', async (event) => {
 
 <script id="hero-scroll-transform">
 (()=>{
-  const hero=document.getElementById('home'),panel=document.getElementById('heroBeforeAfter'),reveal=document.getElementById('heroAfterWrap'),line=document.getElementById('heroBaLine');
-  if(!hero||!panel||!reveal||!line)return;
-  let dragging=false,dragPointer=null;
+  const panel=document.getElementById('heroBeforeAfter');
+  const reveal=document.getElementById('heroAfterWrap');
+  const line=document.getElementById('heroBaLine');
+  if(!panel||!reveal||!line)return;
+
+  let dragging=false, dragPointer=null;
   const clamp=(v,min=0,max=100)=>Math.max(min,Math.min(max,v));
-  const setValue=value=>{const pct=clamp(value);reveal.style.width=pct+'%';panel.style.setProperty('--panel-width',panel.clientWidth+'px');panel.style.setProperty('--line-position',pct+'%');line.style.left=pct+'%';};
-  const updateFromScroll=()=>{if(dragging)return;const range=hero.offsetHeight-window.innerHeight;if(range<=0){setValue(100);return;}setValue(clamp(((window.scrollY-hero.offsetTop)/range)*100));};
-  const setFromPointer=event=>{const r=panel.getBoundingClientRect();if(r.width)setValue(((event.clientX-r.left)/r.width)*100);};
-  panel.addEventListener('pointerdown',event=>{if(event.pointerType==='mouse'&&event.button!==0)return;dragging=true;dragPointer=event.pointerId;panel.setPointerCapture?.(event.pointerId);setFromPointer(event);});
-  panel.addEventListener('pointermove',event=>{if(dragging&&event.pointerId===dragPointer)setFromPointer(event);});
-  const stop=event=>{if(event&&dragPointer!==null&&event.pointerId!==dragPointer)return;dragging=false;dragPointer=null;updateFromScroll();};
-  panel.addEventListener('pointerup',stop);panel.addEventListener('pointercancel',stop);panel.addEventListener('lostpointercapture',stop);
-  window.addEventListener('scroll',updateFromScroll,{passive:true});window.addEventListener('resize',updateFromScroll,{passive:true});
-  if('ResizeObserver'in window)new ResizeObserver(()=>{panel.style.setProperty('--panel-width',panel.clientWidth+'px');updateFromScroll();}).observe(panel);
-  panel.style.overscrollBehavior='contain';setValue(0);updateFromScroll();
+
+  const setValue=value=>{
+    const pct=clamp(value);
+    reveal.style.width=pct+'%';
+    panel.style.setProperty('--panel-width',panel.clientWidth+'px');
+    panel.style.setProperty('--line-position',pct+'%');
+    line.style.left=pct+'%';
+  };
+
+  // A kép saját viewport-pozíciójából számolunk. Ehhez nem kell
+  // mesterségesen meghosszabbítani a főoldalt vagy sticky szekciót létrehozni.
+  const updateFromScroll=()=>{
+    if(dragging)return;
+    const rect=panel.getBoundingClientRect();
+    const travel=window.innerHeight*0.55+rect.height;
+    const progress=((window.innerHeight*0.78)-rect.top)/travel;
+    setValue(clamp(progress*100));
+  };
+
+  const setFromPointer=event=>{
+    const rect=panel.getBoundingClientRect();
+    if(rect.width)setValue(((event.clientX-rect.left)/rect.width)*100);
+  };
+
+  panel.addEventListener('pointerdown',event=>{
+    if(event.pointerType==='mouse'&&event.button!==0)return;
+    dragging=true;
+    dragPointer=event.pointerId;
+    panel.setPointerCapture?.(event.pointerId);
+    setFromPointer(event);
+  });
+  panel.addEventListener('pointermove',event=>{
+    if(dragging&&event.pointerId===dragPointer)setFromPointer(event);
+  });
+  const stop=event=>{
+    if(event&&dragPointer!==null&&event.pointerId!==dragPointer)return;
+    dragging=false;
+    dragPointer=null;
+    updateFromScroll();
+  };
+  panel.addEventListener('pointerup',stop);
+  panel.addEventListener('pointercancel',stop);
+  panel.addEventListener('lostpointercapture',stop);
+
+  window.addEventListener('scroll',updateFromScroll,{passive:true});
+  window.addEventListener('resize',updateFromScroll,{passive:true});
+  if('ResizeObserver'in window){
+    new ResizeObserver(()=>{
+      panel.style.setProperty('--panel-width',panel.clientWidth+'px');
+      updateFromScroll();
+    }).observe(panel);
+  }
+  setValue(0);
+  requestAnimationFrame(updateFromScroll);
 })();
 </script>
 
