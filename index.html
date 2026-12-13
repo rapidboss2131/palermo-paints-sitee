@@ -154,7 +154,17 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
   .hero-before-after{width:min(780px,84%)!important;aspect-ratio:16/9!important;flex:0 0 auto!important;min-height:0!important;max-height:32vh!important;margin:0 auto!important}
   @media(max-width:900px){.hero-before-after{width:90%!important;max-height:30vh!important}}
   @media(max-width:700px){.hero .hero-sticky{gap:12px!important;padding-bottom:12px!important}.hero-before-after{width:100%!important;aspect-ratio:16/10!important;flex:0 0 auto!important;min-height:0!important;max-height:30vh!important}}
-  </style>
+  
+    .project-card .project-name{position:absolute;z-index:3;left:18px;right:18px;bottom:42px;font-weight:900;font-size:clamp(.95rem,1.3vw,1.2rem);letter-spacing:.01em;text-shadow:0 2px 12px #000b}
+    .project-card .project-count{position:absolute;z-index:3;right:14px;top:58px;padding:6px 9px;border-radius:20px;background:#111827c9;border:1px solid #ffffff50;color:#fff;font-size:.68rem;font-weight:900;letter-spacing:.08em}
+    .project-card .portfolio-kind{z-index:3}
+    .gallery-projection-prev,.gallery-projection-next{position:absolute;z-index:4;top:50%;transform:translateY(-50%);width:48px;height:58px;border-radius:14px;border:1px solid #ffffff50;background:#171720d9;color:#fff;font-size:2rem;cursor:pointer;display:grid;place-items:center}
+    .gallery-projection-prev{left:3vw}.gallery-projection-next{right:3vw}
+    .gallery-projection-prev:disabled,.gallery-projection-next:disabled{opacity:.35;cursor:default}
+    .gallery-projection-counter{position:absolute;bottom:5.5vh;left:0;right:0;text-align:center;color:#d7d7e5;font-size:.8rem;font-weight:800;letter-spacing:.12em}
+    body.gallery-open{overflow:hidden}
+    @media(max-width:700px){.gallery-projection-prev{left:10px}.gallery-projection-next{right:10px}.gallery-projection-prev,.gallery-projection-next{width:38px;height:48px}.project-card .project-name{left:12px;right:12px;bottom:38px;font-size:.92rem}}
+</style>
 
 <style id="palermo-hero-scroll-fix-v12">
 /* A scroll runway is required by the before/after reveal script. */
@@ -463,7 +473,182 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
 <div class="price-card"><h3>Matricázás munkadíja</h3><div class="price">3,000,000$</div><p>Ez a csomag kizárólag a matricázás kivitelezésének munkadíját tartalmazza.</p><ul><li>Matricázás munkadíja</li><li>A szükséges kupon nem része a csomagnak</li></ul><a class="btn" href="#kapcsolat" data-select-package="Matricázás munkadíja – 3,000,000$">Ajánlatot kérek</a></div>
 <div class="price-card popular"><span class="popular-label">KOMPLETT CSOMAG</span><h3>Komplett matricázás</h3><div class="price">5,000,000$</div><p>Az 5,000,000$-os ár a matricázást, annak teljes munkadíját és a szükséges kupont is tartalmazza.</p><ul><li>Matricázás</li><li>Matricázás teljes munkadíja az árban</li><li>Szükséges kupon az árban</li></ul><a class="btn primary" href="#kapcsolat" data-select-package="Komplett matricázás – 5,000,000$">Ajánlatot kérek</a></div>
 </div></div></section>
-<section id="referenciak"><div class="wrap"><div class="section-head"><div><div class="eyebrow">A részletek beszélnek helyettünk</div><h2 class="display">VÁLOGATÁS A <span class="gradient">MUNKÁINKBÓL</span></h2></div><p>Minden projekt egyedi. Szűrj kategória szerint, nézd meg a részleteket, és inspirálódj a következő saját dekorációdhoz.</p></div><div class="portfolio-tools"><div class="portfolio-filters" role="group" aria-label="Referenciák szűrése"><button class="portfolio-filter active" type="button" data-filter="all" aria-pressed="true">ÖSSZES MUNKA</button><button class="portfolio-filter" type="button" data-filter="auto" aria-pressed="false">AUTÓMATRICÁZÁS</button><button class="portfolio-filter" type="button" data-filter="motor" aria-pressed="false">MOTORMATRICÁZÁS</button></div><div class="portfolio-count"><strong id="portfolioVisibleCount">32</strong><span>projekt a galériában</span></div></div><div class="gallery portfolio-grid"><a class="gallery-item" data-category="auto" href="assets/gallery/2025-11-10-21-46-09.jpg" aria-label="Palermo Paints referencia 1"><img src="assets/gallery/2025-11-10-21-46-09.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 1. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 01</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/2025-12-20-12-08-22.jpg" aria-label="Palermo Paints referencia 2"><img src="assets/gallery/2025-12-20-12-08-22.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 2. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 02</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery109.jpg" aria-label="Palermo Paints referencia 3"><img src="assets/gallery/gallery109.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 3. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 03</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery118.jpg" aria-label="Palermo Paints referencia 4"><img src="assets/gallery/gallery118.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 4. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 04</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery122.jpg" aria-label="Palermo Paints referencia 5"><img src="assets/gallery/gallery122.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 5. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 05</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery127.jpg" aria-label="Palermo Paints referencia 6"><img src="assets/gallery/gallery127.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 6. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 06</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery130.jpg" aria-label="Palermo Paints referencia 7"><img src="assets/gallery/gallery130.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 7. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 07</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery134.jpg" aria-label="Palermo Paints referencia 8"><img src="assets/gallery/gallery134.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 8. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 08</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery136.jpg" aria-label="Palermo Paints referencia 9"><img src="assets/gallery/gallery136.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 9. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 09</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery140.jpg" aria-label="Palermo Paints referencia 10"><img src="assets/gallery/gallery140.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 10. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 10</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery145.jpg" aria-label="Palermo Paints referencia 11"><img src="assets/gallery/gallery145.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 11. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 11</span></a><a class="gallery-item" data-category="motor" href="assets/gallery/gallery150.jpg" aria-label="Palermo Paints referencia 12"><img src="assets/gallery/gallery150.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 12. referencia" loading="lazy"><span class="portfolio-kind">MOTORMATRICÁZÁS</span><span>REFERENCIA 12</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery157.jpg" aria-label="Palermo Paints referencia 13"><img src="assets/gallery/gallery157.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 13. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 13</span></a><a class="gallery-item" data-category="motor" href="assets/gallery/gallery161.jpg" aria-label="Palermo Paints referencia 14"><img src="assets/gallery/gallery161.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 14. referencia" loading="lazy"><span class="portfolio-kind">MOTORMATRICÁZÁS</span><span>REFERENCIA 14</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery162.jpg" aria-label="Palermo Paints referencia 15"><img src="assets/gallery/gallery162.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 15. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 15</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery167.jpg" aria-label="Palermo Paints referencia 16"><img src="assets/gallery/gallery167.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 16. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 16</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery169.jpg" aria-label="Palermo Paints referencia 17"><img src="assets/gallery/gallery169.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 17. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 17</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery170.jpg" aria-label="Palermo Paints referencia 18"><img src="assets/gallery/gallery170.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 18. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 18</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery173.jpg" aria-label="Palermo Paints referencia 19"><img src="assets/gallery/gallery173.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 19. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 19</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery178.jpg" aria-label="Palermo Paints referencia 20"><img src="assets/gallery/gallery178.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 20. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 20</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery181.jpg" aria-label="Palermo Paints referencia 21"><img src="assets/gallery/gallery181.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 21. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 21</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery183.jpg" aria-label="Palermo Paints referencia 22"><img src="assets/gallery/gallery183.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 22. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 22</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery199.jpg" aria-label="Palermo Paints referencia 23"><img src="assets/gallery/gallery199.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 23. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 23</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery208.jpg" aria-label="Palermo Paints referencia 24"><img src="assets/gallery/gallery208.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 24. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 24</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery211.jpg" aria-label="Palermo Paints referencia 25"><img src="assets/gallery/gallery211.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 25. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 25</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery76.jpg" aria-label="Palermo Paints referencia 26"><img src="assets/gallery/gallery76.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 26. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 26</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery79.jpg" aria-label="Palermo Paints referencia 27"><img src="assets/gallery/gallery79.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 27. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 27</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery83.jpg" aria-label="Palermo Paints referencia 28"><img src="assets/gallery/gallery83.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 28. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 28</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery85.jpg" aria-label="Palermo Paints referencia 29"><img src="assets/gallery/gallery85.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 29. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 29</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery87.jpg" aria-label="Palermo Paints referencia 30"><img src="assets/gallery/gallery87.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 30. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 30</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery91.jpg" aria-label="Palermo Paints referencia 31"><img src="assets/gallery/gallery91.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 31. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 31</span></a><a class="gallery-item" data-category="auto" href="assets/gallery/gallery93.jpg" aria-label="Palermo Paints referencia 32"><img src="assets/gallery/gallery93.jpg" alt="Palermo Paints korábbi autódekorációs munkája – 32. referencia" loading="lazy"><span class="portfolio-kind">AUTÓMATRICÁZÁS</span><span>REFERENCIA 32</span></a></div></div></section>
+<section id="referenciak"><div class="wrap"><div class="section-head"><div><div class="eyebrow">A részletek beszélnek helyettünk</div><h2 class="display">VÁLOGATÁS A <span class="gradient">MUNKÁINKBÓL</span></h2></div><p>Minden projekt egyedi. Szűrj kategória szerint, nézd meg a részleteket, és inspirálódj a következő saját dekorációdhoz.</p></div><div class="portfolio-tools"><div class="portfolio-filters" role="group" aria-label="Referenciák szűrése"><button class="portfolio-filter active" type="button" data-filter="all" aria-pressed="true">ÖSSZES MUNKA</button><button class="portfolio-filter" type="button" data-filter="auto" aria-pressed="false">AUTÓMATRICÁZÁS</button><button class="portfolio-filter" type="button" data-filter="motor" aria-pressed="false">MOTORMATRICÁZÁS</button></div><div class="portfolio-count"><strong id="portfolioVisibleCount">35</strong><span>projekt a galériában</span></div></div><div class="gallery portfolio-grid"><a class="gallery-item project-card" data-category="auto" data-title="Bravon Bull 1500 Limited" data-images='[&quot;assets/references/bravon-bull-1500-limited-1-1.webp&quot;, &quot;assets/references/bravon-bull-1500-limited-1-2.webp&quot;, &quot;assets/references/bravon-bull-1500-limited-1-3.webp&quot;, &quot;assets/references/bravon-bull-1500-limited-1-4.webp&quot;]' href="assets/references/bravon-bull-1500-limited-1-1.webp" aria-label="Bravon Bull 1500 Limited – 4 kép">
+      <img src="assets/references/bravon-bull-1500-limited-1-1.webp" alt="Bravon Bull 1500 Limited – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Bravon Bull 1500 Limited</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Bravon Devil RS-T" data-images='[&quot;assets/references/bravon-devil-rs-t-1-1.webp&quot;, &quot;assets/references/bravon-devil-rs-t-1-2.webp&quot;, &quot;assets/references/bravon-devil-rs-t-1-3.webp&quot;, &quot;assets/references/bravon-devil-rs-t-1-4.webp&quot;]' href="assets/references/bravon-devil-rs-t-1-1.webp" aria-label="Bravon Devil RS-T – 4 kép">
+      <img src="assets/references/bravon-devil-rs-t-1-1.webp" alt="Bravon Devil RS-T – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Bravon Devil RS-T</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Camper" data-images='[&quot;assets/references/camper-1-1.webp&quot;, &quot;assets/references/camper-1-2.webp&quot;, &quot;assets/references/camper-1-3.webp&quot;, &quot;assets/references/camper-2-1.webp&quot;, &quot;assets/references/camper-2-2.webp&quot;, &quot;assets/references/camper-2-3.webp&quot;, &quot;assets/references/camper-2-4.webp&quot;]' href="assets/references/camper-1-1.webp" aria-label="Camper – 7 kép">
+      <img src="assets/references/camper-1-1.webp" alt="Camper – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Camper</span>
+      <span class="project-count">7 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Gamma Nero Vittoria" data-images='[&quot;assets/references/gamma-nero-vittoria-1-1.webp&quot;, &quot;assets/references/gamma-nero-vittoria-1-2.webp&quot;, &quot;assets/references/gamma-nero-vittoria-1-3.webp&quot;, &quot;assets/references/gamma-nero-vittoria-1-4.webp&quot;]' href="assets/references/gamma-nero-vittoria-1-1.webp" aria-label="Gamma Nero Vittoria – 4 kép">
+      <img src="assets/references/gamma-nero-vittoria-1-1.webp" alt="Gamma Nero Vittoria – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Gamma Nero Vittoria</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Heisler 315 Turbo" data-images='[&quot;assets/references/heisler-315-turbo-1-1.webp&quot;, &quot;assets/references/heisler-315-turbo-1-2.webp&quot;, &quot;assets/references/heisler-315-turbo-2-1.webp&quot;, &quot;assets/references/heisler-315-turbo-2-2.webp&quot;, &quot;assets/references/heisler-315-turbo-2-3.webp&quot;, &quot;assets/references/heisler-315-turbo-2-4.webp&quot;, &quot;assets/references/heisler-315-turbo-2-5.webp&quot;, &quot;assets/references/heisler-315-turbo-2-6.webp&quot;, &quot;assets/references/heisler-315-turbo-2-7.webp&quot;]' href="assets/references/heisler-315-turbo-1-1.webp" aria-label="Heisler 315 Turbo – 9 kép">
+      <img src="assets/references/heisler-315-turbo-1-1.webp" alt="Heisler 315 Turbo – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Heisler 315 Turbo</span>
+      <span class="project-count">9 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Előtte – utána" data-images='[&quot;assets/references/hero-elotte.webp&quot;, &quot;assets/references/hero-utana.webp&quot;]' href="assets/references/hero-elotte.webp" aria-label="Előtte – utána – 2 kép">
+      <img src="assets/references/hero-elotte.webp" alt="Előtte – utána – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Előtte – utána</span>
+      <span class="project-count">2 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="motor" data-title="Kaizen Arashi 90" data-images='[&quot;assets/references/kaizen-arashi-90-1-1.webp&quot;, &quot;assets/references/kaizen-arashi-90-1-2.webp&quot;]' href="assets/references/kaizen-arashi-90-1-1.webp" aria-label="Kaizen Arashi 90 – 2 kép">
+      <img src="assets/references/kaizen-arashi-90-1-1.webp" alt="Kaizen Arashi 90 – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">MOTORMATRICÁZÁS</span>
+      <span class="project-name">Kaizen Arashi 90</span>
+      <span class="project-count">2 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="motor" data-title="Kaizen Cavari 70" data-images='[&quot;assets/references/kaizen-cavari-70-1-1.webp&quot;, &quot;assets/references/kaizen-cavari-70-1-2.webp&quot;, &quot;assets/references/kaizen-cavari-70-1-3.webp&quot;]' href="assets/references/kaizen-cavari-70-1-1.webp" aria-label="Kaizen Cavari 70 – 3 kép">
+      <img src="assets/references/kaizen-cavari-70-1-1.webp" alt="Kaizen Cavari 70 – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">MOTORMATRICÁZÁS</span>
+      <span class="project-name">Kaizen Cavari 70</span>
+      <span class="project-count">3 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="motor" data-title="Kazuma Shuryo" data-images='[&quot;assets/references/kazuma-shuryo-1-1.webp&quot;, &quot;assets/references/kazuma-shuryo-1-2.webp&quot;, &quot;assets/references/kazuma-shuryo-2-1.webp&quot;, &quot;assets/references/kazuma-shuryo-2-2.webp&quot;]' href="assets/references/kazuma-shuryo-1-1.webp" aria-label="Kazuma Shuryo – 4 kép">
+      <img src="assets/references/kazuma-shuryo-1-1.webp" alt="Kazuma Shuryo – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">MOTORMATRICÁZÁS</span>
+      <span class="project-name">Kazuma Shuryo</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="motor" data-title="Kurotai Raijin XRS-TI" data-images='[&quot;assets/references/kurotai-raijin-xrs-ti-1-1.webp&quot;, &quot;assets/references/kurotai-raijin-xrs-ti-1-2.webp&quot;, &quot;assets/references/kurotai-raijin-xrs-ti-2-1.webp&quot;, &quot;assets/references/kurotai-raijin-xrs-ti-2-2.webp&quot;]' href="assets/references/kurotai-raijin-xrs-ti-1-1.webp" aria-label="Kurotai Raijin XRS-TI – 4 kép">
+      <img src="assets/references/kurotai-raijin-xrs-ti-1-1.webp" alt="Kurotai Raijin XRS-TI – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">MOTORMATRICÁZÁS</span>
+      <span class="project-name">Kurotai Raijin XRS-TI</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Macraeven S1" data-images='[&quot;assets/references/macraeven-s1-1-1.webp&quot;, &quot;assets/references/macraeven-s1-1-2.webp&quot;]' href="assets/references/macraeven-s1-1-1.webp" aria-label="Macraeven S1 – 2 kép">
+      <img src="assets/references/macraeven-s1-1-1.webp" alt="Macraeven S1 – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Macraeven S1</span>
+      <span class="project-count">2 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="motor" data-title="Maibashi Yurei GTX" data-images='[&quot;assets/references/maibashi-yurei-gtx-1-1.webp&quot;, &quot;assets/references/maibashi-yurei-gtx-1-2.webp&quot;, &quot;assets/references/maibashi-yurei-gtx-2-1.webp&quot;, &quot;assets/references/maibashi-yurei-gtx-2-2.webp&quot;]' href="assets/references/maibashi-yurei-gtx-1-1.webp" aria-label="Maibashi Yurei GTX – 4 kép">
+      <img src="assets/references/maibashi-yurei-gtx-1-1.webp" alt="Maibashi Yurei GTX – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">MOTORMATRICÁZÁS</span>
+      <span class="project-name">Maibashi Yurei GTX</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="motor" data-title="Nakata Minji" data-images='[&quot;assets/references/nakata-minji-1-1.webp&quot;, &quot;assets/references/nakata-minji-1-2.webp&quot;]' href="assets/references/nakata-minji-1-1.webp" aria-label="Nakata Minji – 2 kép">
+      <img src="assets/references/nakata-minji-1-1.webp" alt="Nakata Minji – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">MOTORMATRICÁZÁS</span>
+      <span class="project-name">Nakata Minji</span>
+      <span class="project-count">2 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Oxtrail Trekker" data-images='[&quot;assets/references/oxtrail-trekker-1-1.webp&quot;, &quot;assets/references/oxtrail-trekker-1-2.webp&quot;, &quot;assets/references/oxtrail-trekker-1-3.webp&quot;, &quot;assets/references/oxtrail-trekker-1-4.webp&quot;]' href="assets/references/oxtrail-trekker-1-1.webp" aria-label="Oxtrail Trekker – 4 kép">
+      <img src="assets/references/oxtrail-trekker-1-1.webp" alt="Oxtrail Trekker – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Oxtrail Trekker</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Rendvédelmi jármű" data-images='[&quot;assets/references/rendvedelem-1-1.webp&quot;, &quot;assets/references/rendvedelem-1-2.webp&quot;, &quot;assets/references/rendvedelem-1-3.webp&quot;, &quot;assets/references/rendvedelem-1-4.webp&quot;, &quot;assets/references/rendvedelem-2-1.webp&quot;, &quot;assets/references/rendvedelem-2-2.webp&quot;, &quot;assets/references/rendvedelem-2-3.webp&quot;, &quot;assets/references/rendvedelem-2-4.webp&quot;]' href="assets/references/rendvedelem-1-1.webp" aria-label="Rendvédelmi jármű – 8 kép">
+      <img src="assets/references/rendvedelem-1-1.webp" alt="Rendvédelmi jármű – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Rendvédelmi jármű</span>
+      <span class="project-count">8 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Rockland Conquer 8" data-images='[&quot;assets/references/rockland-conquer-8-1-1.webp&quot;, &quot;assets/references/rockland-conquer-8-1-2.webp&quot;, &quot;assets/references/rockland-conquer-8-2-1.webp&quot;, &quot;assets/references/rockland-conquer-8-2-2.webp&quot;, &quot;assets/references/rockland-conquer-8-2-3.webp&quot;, &quot;assets/references/rockland-conquer-8-3-1.webp&quot;, &quot;assets/references/rockland-conquer-8-3-2.webp&quot;, &quot;assets/references/rockland-conquer-8-3-3.webp&quot;, &quot;assets/references/rockland-conquer-8-3-4.webp&quot;, &quot;assets/references/rockland-conquer-8-3-5.webp&quot;, &quot;assets/references/rockland-conquer-8-4-1.webp&quot;, &quot;assets/references/rockland-conquer-8-4-2.webp&quot;, &quot;assets/references/rockland-conquer-8-4-3.webp&quot;, &quot;assets/references/rockland-conquer-8-4-4.webp&quot;, &quot;assets/references/rockland-conquer-8-4-5.webp&quot;, &quot;assets/references/rockland-conquer-8-4-6.webp&quot;]' href="assets/references/rockland-conquer-8-1-1.webp" aria-label="Rockland Conquer 8 – 16 kép">
+      <img src="assets/references/rockland-conquer-8-1-1.webp" alt="Rockland Conquer 8 – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Rockland Conquer 8</span>
+      <span class="project-count">16 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="motor" data-title="Sanchez" data-images='[&quot;assets/references/sanchez-1-1.webp&quot;, &quot;assets/references/sanchez-1-2.webp&quot;]' href="assets/references/sanchez-1-1.webp" aria-label="Sanchez – 2 kép">
+      <img src="assets/references/sanchez-1-1.webp" alt="Sanchez – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">MOTORMATRICÁZÁS</span>
+      <span class="project-name">Sanchez</span>
+      <span class="project-count">2 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Sienna 175Y" data-images='[&quot;assets/references/sienna-175y-1-1.webp&quot;, &quot;assets/references/sienna-175y-1-2.webp&quot;, &quot;assets/references/sienna-175y-1-3.webp&quot;]' href="assets/references/sienna-175y-1-1.webp" aria-label="Sienna 175Y – 3 kép">
+      <img src="assets/references/sienna-175y-1-1.webp" alt="Sienna 175Y – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Sienna 175Y</span>
+      <span class="project-count">3 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Sienna 480XS" data-images='[&quot;assets/references/sienna-480xs-1-1.webp&quot;, &quot;assets/references/sienna-480xs-1-2.webp&quot;, &quot;assets/references/sienna-480xs-1-3.webp&quot;, &quot;assets/references/sienna-480xs-2-1.webp&quot;, &quot;assets/references/sienna-480xs-2-2.webp&quot;]' href="assets/references/sienna-480xs-1-1.webp" aria-label="Sienna 480XS – 5 kép">
+      <img src="assets/references/sienna-480xs-1-1.webp" alt="Sienna 480XS – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Sienna 480XS</span>
+      <span class="project-count">5 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Sienna T-RS" data-images='[&quot;assets/references/sienna-t-rs-1-1.webp&quot;, &quot;assets/references/sienna-t-rs-1-2.webp&quot;, &quot;assets/references/sienna-t-rs-1-3.webp&quot;]' href="assets/references/sienna-t-rs-1-1.webp" aria-label="Sienna T-RS – 3 kép">
+      <img src="assets/references/sienna-t-rs-1-1.webp" alt="Sienna T-RS – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Sienna T-RS</span>
+      <span class="project-count">3 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Sienna Tengoki S25 T-RS" data-images='[&quot;assets/references/sienna-tengoki-s25-t-rs-1-1.webp&quot;, &quot;assets/references/sienna-tengoki-s25-t-rs-1-2.webp&quot;, &quot;assets/references/sienna-tengoki-s25-t-rs-1-3.webp&quot;, &quot;assets/references/sienna-tengoki-s25-t-rs-1-4.webp&quot;]' href="assets/references/sienna-tengoki-s25-t-rs-1-1.webp" aria-label="Sienna Tengoki S25 T-RS – 4 kép">
+      <img src="assets/references/sienna-tengoki-s25-t-rs-1-1.webp" alt="Sienna Tengoki S25 T-RS – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Sienna Tengoki S25 T-RS</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Steiner Gruppe C 206" data-images='[&quot;assets/references/steiner-gruppe-c-206-1-1.webp&quot;, &quot;assets/references/steiner-gruppe-c-206-1-2.webp&quot;, &quot;assets/references/steiner-gruppe-c-206-1-3.webp&quot;, &quot;assets/references/steiner-gruppe-c-206-1-4.webp&quot;, &quot;assets/references/steiner-gruppe-c-206-2-1.webp&quot;, &quot;assets/references/steiner-gruppe-c-206-2-2.webp&quot;, &quot;assets/references/steiner-gruppe-c-206-2-3.webp&quot;, &quot;assets/references/steiner-gruppe-c-206-3-1.webp&quot;, &quot;assets/references/steiner-gruppe-c-206-3-2.webp&quot;, &quot;assets/references/steiner-gruppe-c-206-3-3.webp&quot;, &quot;assets/references/steiner-gruppe-c-206-3-4.webp&quot;, &quot;assets/references/steiner-gruppe-c-206-3-5.webp&quot;, &quot;assets/references/steiner-gruppe-c-206-3-6.webp&quot;]' href="assets/references/steiner-gruppe-c-206-1-1.webp" aria-label="Steiner Gruppe C 206 – 13 kép">
+      <img src="assets/references/steiner-gruppe-c-206-1-1.webp" alt="Steiner Gruppe C 206 – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Steiner Gruppe C 206</span>
+      <span class="project-count">13 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Steiner Gruppe E 210" data-images='[&quot;assets/references/steiner-gruppe-e-210-1-1.webp&quot;, &quot;assets/references/steiner-gruppe-e-210-1-2.webp&quot;, &quot;assets/references/steiner-gruppe-e-210-1-3.webp&quot;, &quot;assets/references/steiner-gruppe-e-210-1-4.webp&quot;]' href="assets/references/steiner-gruppe-e-210-1-1.webp" aria-label="Steiner Gruppe E 210 – 4 kép">
+      <img src="assets/references/steiner-gruppe-e-210-1-1.webp" alt="Steiner Gruppe E 210 – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Steiner Gruppe E 210</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Steiner Gruppe EVO2" data-images='[&quot;assets/references/steiner-gruppe-evo2-1-1.webp&quot;, &quot;assets/references/steiner-gruppe-evo2-1-2.webp&quot;, &quot;assets/references/steiner-gruppe-evo2-1-3.webp&quot;, &quot;assets/references/steiner-gruppe-evo2-1-4.webp&quot;]' href="assets/references/steiner-gruppe-evo2-1-1.webp" aria-label="Steiner Gruppe EVO2 – 4 kép">
+      <img src="assets/references/steiner-gruppe-evo2-1-1.webp" alt="Steiner Gruppe EVO2 – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Steiner Gruppe EVO2</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Steiner Gruppe G 463" data-images='[&quot;assets/references/steiner-gruppe-g-463-1-1.webp&quot;, &quot;assets/references/steiner-gruppe-g-463-1-2.webp&quot;, &quot;assets/references/steiner-gruppe-g-463-1-3.webp&quot;, &quot;assets/references/steiner-gruppe-g-463-1-4.webp&quot;]' href="assets/references/steiner-gruppe-g-463-1-1.webp" aria-label="Steiner Gruppe G 463 – 4 kép">
+      <img src="assets/references/steiner-gruppe-g-463-1-1.webp" alt="Steiner Gruppe G 463 – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Steiner Gruppe G 463</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Steiner Kurier" data-images='[&quot;assets/references/steiner-kurier-1-1.webp&quot;, &quot;assets/references/steiner-kurier-1-2.webp&quot;, &quot;assets/references/steiner-kurier-1-3.webp&quot;, &quot;assets/references/steiner-kurier-1-4.webp&quot;, &quot;assets/references/steiner-kurier-1-5.webp&quot;, &quot;assets/references/steiner-kurier-1-6.webp&quot;, &quot;assets/references/steiner-kurier-1-7.webp&quot;, &quot;assets/references/steiner-kurier-2-1.webp&quot;, &quot;assets/references/steiner-kurier-2-2.webp&quot;, &quot;assets/references/steiner-kurier-2-3.webp&quot;, &quot;assets/references/steiner-kurier-2-4.webp&quot;, &quot;assets/references/steiner-kurier-2-5.webp&quot;, &quot;assets/references/steiner-kurier-2-6.webp&quot;]' href="assets/references/steiner-kurier-1-1.webp" aria-label="Steiner Kurier – 13 kép">
+      <img src="assets/references/steiner-kurier-1-1.webp" alt="Steiner Kurier – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Steiner Kurier</span>
+      <span class="project-count">13 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Steiner S63" data-images='[&quot;assets/references/steiner-s63-1-1.webp&quot;, &quot;assets/references/steiner-s63-1-2.webp&quot;, &quot;assets/references/steiner-s63-1-3.webp&quot;, &quot;assets/references/steiner-s63-1-4.webp&quot;, &quot;assets/references/steiner-s63-1-5.webp&quot;, &quot;assets/references/steiner-s63-1-6.webp&quot;, &quot;assets/references/steiner-s63-2-1.webp&quot;, &quot;assets/references/steiner-s63-2-2.webp&quot;, &quot;assets/references/steiner-s63-2-3.webp&quot;, &quot;assets/references/steiner-s63-3-1.webp&quot;, &quot;assets/references/steiner-s63-3-2.webp&quot;, &quot;assets/references/steiner-s63-4-1.webp&quot;, &quot;assets/references/steiner-s63-4-2.webp&quot;, &quot;assets/references/steiner-s63-5-1.webp&quot;, &quot;assets/references/steiner-s63-5-2.webp&quot;, &quot;assets/references/steiner-s63-6-1.webp&quot;, &quot;assets/references/steiner-s63-6-2.webp&quot;, &quot;assets/references/steiner-s63-6-3.webp&quot;, &quot;assets/references/steiner-s63-6-4.webp&quot;, &quot;assets/references/steiner-s63-7-1.webp&quot;, &quot;assets/references/steiner-s63-7-2.webp&quot;, &quot;assets/references/steiner-s63-7-3.webp&quot;, &quot;assets/references/steiner-s63-7-4.webp&quot;]' href="assets/references/steiner-s63-1-1.webp" aria-label="Steiner S63 – 23 kép">
+      <img src="assets/references/steiner-s63-1-1.webp" alt="Steiner S63 – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Steiner S63</span>
+      <span class="project-count">23 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Steiner SMT GT" data-images='[&quot;assets/references/steiner-smt-gt-1-1.webp&quot;, &quot;assets/references/steiner-smt-gt-1-2.webp&quot;, &quot;assets/references/steiner-smt-gt-1-3.webp&quot;, &quot;assets/references/steiner-smt-gt-1-4.webp&quot;]' href="assets/references/steiner-smt-gt-1-1.webp" aria-label="Steiner SMT GT – 4 kép">
+      <img src="assets/references/steiner-smt-gt-1-1.webp" alt="Steiner SMT GT – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Steiner SMT GT</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Übermachen S4 – konkurencia" data-images='[&quot;assets/references/ubermachen-s4-konkurrenz-1-1.webp&quot;, &quot;assets/references/ubermachen-s4-konkurrenz-1-2.webp&quot;, &quot;assets/references/ubermachen-s4-konkurrenz-1-3.webp&quot;, &quot;assets/references/ubermachen-s4-konkurrenz-1-4.webp&quot;, &quot;assets/references/ubermachen-s4-konkurrenz-1-5.webp&quot;, &quot;assets/references/ubermachen-s4-konkurrenz-1-6.webp&quot;, &quot;assets/references/ubermachen-s4-konkurrenz-1-7.webp&quot;]' href="assets/references/ubermachen-s4-konkurrenz-1-1.webp" aria-label="Übermachen S4 – konkurencia – 7 kép">
+      <img src="assets/references/ubermachen-s4-konkurrenz-1-1.webp" alt="Übermachen S4 – konkurencia – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Übermachen S4 – konkurencia</span>
+      <span class="project-count">7 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Übermachen S8 – konkurencia" data-images='[&quot;assets/references/ubermachen-s8-konkurrenz-1-1.webp&quot;, &quot;assets/references/ubermachen-s8-konkurrenz-1-2.webp&quot;]' href="assets/references/ubermachen-s8-konkurrenz-1-1.webp" aria-label="Übermachen S8 – konkurencia – 2 kép">
+      <img src="assets/references/ubermachen-s8-konkurrenz-1-1.webp" alt="Übermachen S8 – konkurencia – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Übermachen S8 – konkurencia</span>
+      <span class="project-count">2 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Übermachen Style 3 E46" data-images='[&quot;assets/references/ubermachen-style-3-e46-1-1.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-1-2.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-1-3.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-2-1.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-2-2.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-3-1.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-3-2.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-3-3.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-3-4.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-4-1.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-4-2.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-4-3.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-4-4.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-5-1.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-5-2.webp&quot;, &quot;assets/references/ubermachen-style-3-e46-5-3.webp&quot;]' href="assets/references/ubermachen-style-3-e46-1-1.webp" aria-label="Übermachen Style 3 E46 – 16 kép">
+      <img src="assets/references/ubermachen-style-3-e46-1-1.webp" alt="Übermachen Style 3 E46 – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Übermachen Style 3 E46</span>
+      <span class="project-count">16 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Übermachen Style 7 E38" data-images='[&quot;assets/references/ubermachen-style-7-e38-1-1.webp&quot;, &quot;assets/references/ubermachen-style-7-e38-1-2.webp&quot;, &quot;assets/references/ubermachen-style-7-e38-1-3.webp&quot;]' href="assets/references/ubermachen-style-7-e38-1-1.webp" aria-label="Übermachen Style 7 E38 – 3 kép">
+      <img src="assets/references/ubermachen-style-7-e38-1-1.webp" alt="Übermachen Style 7 E38 – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Übermachen Style 7 E38</span>
+      <span class="project-count">3 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Valmorin Elysion" data-images='[&quot;assets/references/valmorin-elysion-1-1.webp&quot;, &quot;assets/references/valmorin-elysion-1-2.webp&quot;, &quot;assets/references/valmorin-elysion-1-3.webp&quot;]' href="assets/references/valmorin-elysion-1-1.webp" aria-label="Valmorin Elysion – 3 kép">
+      <img src="assets/references/valmorin-elysion-1-1.webp" alt="Valmorin Elysion – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Valmorin Elysion</span>
+      <span class="project-count">3 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Zivilfahr Käfer" data-images='[&quot;assets/references/zivilfahr-kafer-1-1.webp&quot;, &quot;assets/references/zivilfahr-kafer-1-2.webp&quot;, &quot;assets/references/zivilfahr-kafer-1-3.webp&quot;, &quot;assets/references/zivilfahr-kafer-1-4.webp&quot;]' href="assets/references/zivilfahr-kafer-1-1.webp" aria-label="Zivilfahr Käfer – 4 kép">
+      <img src="assets/references/zivilfahr-kafer-1-1.webp" alt="Zivilfahr Käfer – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Zivilfahr Käfer</span>
+      <span class="project-count">4 FOTÓ</span>
+    </a><a class="gallery-item project-card" data-category="auto" data-title="Zivilfahr Trion 4" data-images='[&quot;assets/references/zivilfahr-trion-4-1-1.webp&quot;, &quot;assets/references/zivilfahr-trion-4-1-2.webp&quot;, &quot;assets/references/zivilfahr-trion-4-2-1.webp&quot;, &quot;assets/references/zivilfahr-trion-4-2-2.webp&quot;, &quot;assets/references/zivilfahr-trion-4-2-3.webp&quot;, &quot;assets/references/zivilfahr-trion-4-2-4.webp&quot;, &quot;assets/references/zivilfahr-trion-4-2-5.webp&quot;, &quot;assets/references/zivilfahr-trion-4-2-6.webp&quot;, &quot;assets/references/zivilfahr-trion-4-2-7.webp&quot;]' href="assets/references/zivilfahr-trion-4-1-1.webp" aria-label="Zivilfahr Trion 4 – 9 kép">
+      <img src="assets/references/zivilfahr-trion-4-1-1.webp" alt="Zivilfahr Trion 4 – Palermo Paints referencia" loading="lazy">
+      <span class="portfolio-kind">AUTÓMATRICÁZÁS</span>
+      <span class="project-name">Zivilfahr Trion 4</span>
+      <span class="project-count">9 FOTÓ</span>
+    </a></div></div></section>
 
 <section id="kapcsolat"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Kezdjük el a közös munkát</div><h2 class="display">VAN EGY <span class="gradient">ÖTLETED?</span></h2></div><p>Írd meg, milyen autóra és milyen dekorációra gondoltál. A kitöltött ajánlatkérésedet közvetlenül elküldjük a Discord ügyfélszolgálati csatornájába.</p></div><div class="contact-grid"><div class="contact-info"><h3>Kapcsolat</h3><p>Ajánlatkéréshez töltsd ki az űrlapot, az ajánlatkérésed közvetlenül megérkezik hozzánk Discordon.</p><div class="contact-line"><small>KAPCSOLAT</small><strong>Palermo Paints – Discord</strong></div><div class="contact-line"><small>ÜZENET</small><strong><a href="https://discord.com/users/1308447307905241159">Discord-profil megnyitása ↗</a></strong></div><div class="contact-line"><small>TELEFON</small><strong><button type="button" class="copy-phone" data-copy-phone="+38-77-812-6841" aria-label="Telefonszám másolása">+38-77-812-6841 <span aria-hidden="true">⧉</span></button></strong></div><div class="contact-line"><small>AJÁNLATKÉRÉS</small><strong>Űrlapon keresztül, Discordon</strong></div><div class="location-visuals">
 <div class="location-photo"><img src="assets/telephely.webp" alt="Palermo Paints telephelye"><span>PALERMO PAINTS · TELEPHELY</span></div>
@@ -505,10 +690,13 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
 <div class="wrap"><div class="cta"><div><div class="eyebrow">A következő projekted itt kezdődik</div><h2 class="display">TEDD <span class="gradient">EMLÉKEZETESSÉ.</span></h2><p>Mutasd meg, milyen stílust képzeltél el az autódnak.</p></div><a class="btn primary" href="#kapcsolat">VÁGJUNK BELE ↗</a></div></div>
 </main>
 <footer class="footer"><div class="wrap foot"><a class="brand" href="#home"><img class="brand-logo" src="assets/palermo-logo.webp" alt="Palermo Paints logó"> PALERMO <span class="gradient">PAINTS</span></a><span>© <span id="year"></span> PALERMO PAINTS STUDIO · Minden jog fenntartva.</span><div class="footlinks"><a href="#home">Főoldal</a><a href="#kapcsolat">Kapcsolat</a><a href="#arak">Árak</a><a class="admin-entry" href="admin.html" aria-label="Adminisztráció" title="Adminisztráció"><span aria-hidden="true">⌑</span> Admin</a></div></div></footer>
-<div class="gallery-projection" id="galleryProjection" aria-hidden="true" role="dialog" aria-label="Referencia kép nagy nézetben">
+<div class="gallery-projection" id="galleryProjection" aria-hidden="true" role="dialog" aria-label="Referencia képek nagy nézetben">
   <button class="gallery-projection-close" type="button" aria-label="Bezárás">×</button>
+  <button class="gallery-projection-prev" type="button" aria-label="Előző kép">‹</button>
   <img alt="" src="">
+  <button class="gallery-projection-next" type="button" aria-label="Következő kép">›</button>
   <div class="gallery-projection-caption">PALERMO PAINTS · REFERENCIA</div>
+  <div class="gallery-projection-counter" aria-live="polite"></div>
 </div>
 <script src="status-config.js"></script>
 <script>
@@ -530,41 +718,54 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
     }));
   })();
 
-  // Hover/focus projection for portfolio images; never navigate away from the page.
+  // Grouped project gallery: every vehicle opens its complete photo set.
   (function(){
     const layer=document.getElementById('galleryProjection');
+    if(!layer)return;
     const preview=layer.querySelector('img');
     const caption=layer.querySelector('.gallery-projection-caption');
-    const closeButton=layer.querySelector('button');
-    let hoverTimer=null;
-    let closeTimer=null;
-    function show(item){
-      const image=item.querySelector('img');
-      const source=image?.currentSrc||image?.src||item.getAttribute('href');
-      if(!source)return;
-      clearTimeout(hoverTimer);clearTimeout(closeTimer);
-      preview.src=source;preview.alt=image?.alt||'Palermo Paints referencia';
-      caption.textContent=item.querySelector('span')?.textContent||'PALERMO PAINTS · REFERENCIA';
-      layer.classList.add('active');layer.setAttribute('aria-hidden','false');
+    const counter=layer.querySelector('.gallery-projection-counter');
+    const closeButton=layer.querySelector('.gallery-projection-close');
+    const prevButton=layer.querySelector('.gallery-projection-prev');
+    const nextButton=layer.querySelector('.gallery-projection-next');
+    let images=[], title='', index=0;
+    function render(){
+      preview.src=images[index];
+      preview.alt=title+' – '+(index+1)+'. kép';
+      caption.textContent=title.toLocaleUpperCase('hu-HU')+' · PALERMO PAINTS';
+      counter.textContent=(index+1)+' / '+images.length;
+      prevButton.disabled=images.length<2;
+      nextButton.disabled=images.length<2;
     }
-    function hide(){clearTimeout(hoverTimer);clearTimeout(closeTimer);layer.classList.remove('active');layer.setAttribute('aria-hidden','true');}
-    document.querySelectorAll('.gallery-item').forEach(item=>{
-      item.addEventListener('mouseenter',()=>{
-        clearTimeout(hoverTimer);clearTimeout(closeTimer);
-        hoverTimer=setTimeout(()=>show(item),3000);
-      });
-      item.addEventListener('mouseleave',()=>{
-        clearTimeout(hoverTimer);
-        if(layer.classList.contains('active'))closeTimer=setTimeout(hide,180);
-      });
-      item.addEventListener('click',event=>{event.preventDefault();show(item);});
-      item.removeAttribute('target');
+    function open(card){
+      try{images=JSON.parse(card.dataset.images||'[]')}catch{images=[]}
+      if(!images.length)return;
+      title=card.dataset.title||'Referencia';
+      index=0;render();
+      layer.classList.add('active');
+      layer.setAttribute('aria-hidden','false');
+      document.body.classList.add('gallery-open');
+    }
+    function close(){
+      layer.classList.remove('active');
+      layer.setAttribute('aria-hidden','true');
+      document.body.classList.remove('gallery-open');
+      preview.removeAttribute('src');
+    }
+    function move(step){if(!images.length)return;index=(index+step+images.length)%images.length;render();}
+    document.querySelectorAll('.project-card').forEach(card=>{
+      card.addEventListener('click',event=>{event.preventDefault();open(card);});
     });
-    layer.addEventListener('mouseenter',()=>{clearTimeout(hoverTimer);clearTimeout(closeTimer);});
-    layer.addEventListener('mouseleave',hide);
-    closeButton.addEventListener('click',hide);
-    layer.addEventListener('click',event=>{if(event.target===layer)hide();});
-    document.addEventListener('keydown',event=>{if(event.key==='Escape')hide();});
+    closeButton.addEventListener('click',close);
+    prevButton.addEventListener('click',()=>move(-1));
+    nextButton.addEventListener('click',()=>move(1));
+    layer.addEventListener('click',event=>{if(event.target===layer)close();});
+    document.addEventListener('keydown',event=>{
+      if(!layer.classList.contains('active'))return;
+      if(event.key==='Escape')close();
+      if(event.key==='ArrowLeft')move(-1);
+      if(event.key==='ArrowRight')move(1);
+    });
   })();
 
   // Live Discord presence and activity.
