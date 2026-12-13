@@ -253,12 +253,195 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
 @media(max-width:700px){#home.hero{padding:82px 0 22px!important}#home .hero-sticky{gap:14px!important}#home .hero-before-after{width:100%!important;aspect-ratio:16/10!important;border-radius:16px!important}#discord-aktivitas{padding:22px 0 34px!important}}
 </style>
 <style id="palermo-v26-scroll-slider-guard">html,body{max-width:100%;overflow-x:hidden}#home{position:relative;overflow-x:clip!important;overscroll-behavior-x:none}#home .hero-before-after{position:relative;overflow:hidden!important;contain:paint;touch-action:pan-y!important}#home .hero-after-wrap{left:0;right:auto;max-width:100%;overflow:hidden!important;pointer-events:none}#home .hero-after-wrap img{position:absolute;left:0;top:0;width:var(--panel-width,100%);height:100%;max-width:none}#home .ba-line{pointer-events:none}</style>
+<style id="palermo-theme-styles">
+:root[data-theme="light"]{color-scheme:light;--bg:#f4f5f9;--panel:#fff;--panel2:#f0f1f6;--line:#dfe2eb;--muted:#626b7d;--white:#171927;--text:#171927;--surface:#fff;--surface-2:#f3f4f8;--surface-3:#e9ebf2;--line-strong:#cbd0dc;--shadow:0 18px 50px #20243a18}
+:root[data-theme="light"] body{background:radial-gradient(ellipse at 12% 8%,#f6cfe2 0,transparent 34%),radial-gradient(ellipse at 92% 18%,#dceafa 0,transparent 35%),var(--bg);color:var(--white)}
+:root[data-theme="light"] .topbar{background:#f4f5f9eF;border-color:#dfe2eb}
+:root[data-theme="light"] .nav{background:#ffffffed;border-color:#dfe2eb;box-shadow:0 12px 35px #0000000c}
+:root[data-theme="light"] .navlinks{color:#525b6d}:root[data-theme="light"] .hamb{color:#171927}
+:root[data-theme="light"] .btn:not(.primary){background:#ffffff;color:#25283a;border-color:#cfd3df}
+:root[data-theme="light"] .panel,:root[data-theme="light"] .discord-panel,:root[data-theme="light"] .item,:root[data-theme="light"] .card{background:#ffffffed;color:#202336;border-color:#dfe2eb}
+:root[data-theme="light"] input,:root[data-theme="light"] textarea,:root[data-theme="light"] select{background:#fff!important;color:#202336!important;border-color:#cbd0dc!important}
+:root[data-theme="light"] .muted,:root[data-theme="light"] .navlinks,:root[data-theme="light"] .item p{color:#596174}
+:root[data-theme="light"] .grid-bg{background-image:linear-gradient(#25283a0a 1px,transparent 1px),linear-gradient(90deg,#25283a0a 1px,transparent 1px)}
+:root[data-theme="light"] .status{color:#16845c}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:8px 12px;border:1px solid var(--line-strong,#555);border-radius:10px;background:var(--panel,#171923);color:var(--white,#fff);font:700 12px inherit;cursor:pointer;white-space:nowrap}
+@media(max-width:700px){.theme-toggle{padding:7px 9px;font-size:11px}}
+
+/* V33 light-mode contrast and surface normalization */
+:root[data-theme="light"]{color-scheme:light;--bg:#f4f5f9;--panel:#fff;--panel2:#f0f2f7;--line:#dce1eb;--muted:#586174;--white:#1b2030}
+:root[data-theme="light"] body{color:#1b2030}
+:root[data-theme="light"] .topbar,:root[data-theme="light"] .nav,:root[data-theme="light"] .panel,:root[data-theme="light"] .card,:root[data-theme="light"] .service,:root[data-theme="light"] .price-card,:root[data-theme="light"] .contact-card,:root[data-theme="light"] .review-card,:root[data-theme="light"] .work-card,:root[data-theme="light"] .discord-panel,:root[data-theme="light"] .gallery-item{background-color:#fff;color:#202638;border-color:#dce1eb;box-shadow:0 12px 32px #26334a12}
+:root[data-theme="light"] .hero,:root[data-theme="light"] .about,:root[data-theme="light"] .services,:root[data-theme="light"] .pricing,:root[data-theme="light"] .reviews,:root[data-theme="light"] .contact,:root[data-theme="light"] .portfolio{color:#202638}
+:root[data-theme="light"] h1,:root[data-theme="light"] h2,:root[data-theme="light"] h3,:root[data-theme="light"] h4,:root[data-theme="light"] .display,:root[data-theme="light"] .title,:root[data-theme="light"] .brand{color:#171b2b}
+:root[data-theme="light"] p,:root[data-theme="light"] .muted,:root[data-theme="light"] .details,:root[data-theme="light"] .about-copy,:root[data-theme="light"] .hero-copy,:root[data-theme="light"] .contact-info,:root[data-theme="light"] .review-date,:root[data-theme="light"] .work-meta{color:#596276}
+:root[data-theme="light"] .eyebrow,:root[data-theme="light"] .tag,:root[data-theme="light"] .label{color:#8a2862}
+:root[data-theme="light"] .navlinks{color:#424b60}
+:root[data-theme="light"] .btn:not(.primary),:root[data-theme="light"] .button:not(.primary){background:#fff;color:#202638;border-color:#cbd2df}
+:root[data-theme="light"] .theme-toggle{background:#fff;color:#202638;border-color:#cbd2df}
+:root[data-theme="light"] input,:root[data-theme="light"] textarea,:root[data-theme="light"] select{background:#fff!important;color:#202638!important;border-color:#cbd2df!important}
+:root[data-theme="light"] input::placeholder,:root[data-theme="light"] textarea::placeholder{color:#858da0}
+:root[data-theme="light"] .grid-bg{background-image:linear-gradient(#26334a0a 1px,transparent 1px),linear-gradient(90deg,#26334a0a 1px,transparent 1px)}
+:root[data-theme="light"] .status,:root[data-theme="light"] .portfolio-count,:root[data-theme="light"] .discord-updated{color:#167653}
+:root[data-theme="light"] .status,:root[data-theme="light"] .portfolio-filter,:root[data-theme="light"] .filter,:root[data-theme="light"] .checks{border-color:#dce1eb}
+:root[data-theme="light"] .portfolio-filter,:root[data-theme="light"] .filter{background:#fff;color:#424b60}
+:root[data-theme="light"] .portfolio-filter.active,:root[data-theme="light"] .filter.active{background:#fce8f2;color:#8a2862;border-color:#efb8d2}
+:root[data-theme="light"] .discord-empty,:root[data-theme="light"] .review-empty,:root[data-theme="light"] .empty,:root[data-theme="light"] .form-note{color:#596276;background:#f7f8fb;border-color:#dce1eb}
+:root[data-theme="light"] .ico,:root[data-theme="light"] .icon{color:#7d315f}
+:root[data-theme="light"] .footer{background:#e9ecf3;color:#4d566a;border-color:#dce1eb}
+
+
+/* V34 – comprehensive light theme fixes for all requested homepage sections */
+:root[data-theme="light"] .work-card,
+:root[data-theme="light"] .service,
+:root[data-theme="light"] .price-card,
+:root[data-theme="light"] .review-card,
+:root[data-theme="light"] .contact-info,
+:root[data-theme="light"] .contact-form,
+:root[data-theme="light"] .faq details,
+:root[data-theme="light"] .cta {
+  background:#ffffff !important; color:#202638 !important;
+  border-color:#dce1eb !important;
+  box-shadow:0 12px 30px rgba(32,42,62,.08) !important;
+}
+:root[data-theme="light"] .work-card h3,
+:root[data-theme="light"] .service h3,
+:root[data-theme="light"] .price-card h3,
+:root[data-theme="light"] .price-card h2,
+:root[data-theme="light"] .price-card .price,
+:root[data-theme="light"] .review-card h3,
+:root[data-theme="light"] .contact-info h3,
+:root[data-theme="light"] .contact-form h3,
+:root[data-theme="light"] .faq summary,
+:root[data-theme="light"] .cta h2 { color:#171b2b !important; }
+:root[data-theme="light"] .work-card p,
+:root[data-theme="light"] .work-card .work-meta,
+:root[data-theme="light"] .service p,
+:root[data-theme="light"] .price-card p,
+:root[data-theme="light"] .price-card li,
+:root[data-theme="light"] .review-card p,
+:root[data-theme="light"] .contact-info p,
+:root[data-theme="light"] .contact-form p,
+:root[data-theme="light"] .contact-line,
+:root[data-theme="light"] .faq p,
+:root[data-theme="light"] .cta p { color:#596276 !important; }
+:root[data-theme="light"] .service .ico,
+:root[data-theme="light"] .service .icon,
+:root[data-theme="light"] .service svg,
+:root[data-theme="light"] .price-card .ico,
+:root[data-theme="light"] .price-card svg,
+:root[data-theme="light"] .review-card svg { color:#a52d70 !important; stroke:currentColor; }
+:root[data-theme="light"] .price-card .tag,
+:root[data-theme="light"] .work-card .tag,
+:root[data-theme="light"] .service .tag { color:#8a2862 !important; background:#fce8f2 !important; border-color:#efc5da !important; }
+:root[data-theme="light"] .price-card .btn:not(.primary),
+:root[data-theme="light"] .work-card .btn:not(.primary),
+:root[data-theme="light"] .contact-info .btn:not(.primary) { background:#fff !important; color:#202638 !important; border-color:#cbd2df !important; }
+:root[data-theme="light"] .faq details[open] { background:#fff7fb !important; border-color:#e7b9d1 !important; }
+:root[data-theme="light"] .faq summary::marker { color:#a52d70; }
+:root[data-theme="light"] .contact-info,
+:root[data-theme="light"] .contact-form { background:#fff !important; }
+:root[data-theme="light"] .contact-line { border-color:#e4e7ef !important; }
+
+/* V35 – explicit light theme for the customer reviews section (V15 markup) */
+:root[data-theme="light"] #ertekelesek .reviews-public,
+:root[data-theme="light"] #ertekelesek .review-form {
+  background:#ffffff !important;
+  color:#202638 !important;
+  border:1px solid #dce1eb !important;
+  box-shadow:0 12px 30px rgba(32,42,62,.08) !important;
+}
+:root[data-theme="light"] #ertekelesek .review-form h3,
+:root[data-theme="light"] #ertekelesek .reviews-public h3,
+:root[data-theme="light"] #ertekelesek .review-form label,
+:root[data-theme="light"] #ertekelesek .review-card-name {
+  color:#171b2b !important;
+}
+:root[data-theme="light"] #ertekelesek .review-form-note,
+:root[data-theme="light"] #ertekelesek .reviews-summary,
+:root[data-theme="light"] #ertekelesek .review-counter,
+:root[data-theme="light"] #ertekelesek .review-date,
+:root[data-theme="light"] #ertekelesek .review-card p {
+  color:#596276 !important;
+}
+:root[data-theme="light"] #ertekelesek .review-empty {
+  background:#f7f8fb !important;
+  color:#596276 !important;
+  border-color:#cbd2df !important;
+}
+:root[data-theme="light"] #ertekelesek .review-rating label { color:#aab1bf !important; }
+:root[data-theme="light"] #ertekelesek .review-rating label:hover,
+:root[data-theme="light"] #ertekelesek .review-rating label:hover ~ label,
+:root[data-theme="light"] #ertekelesek .review-rating input:checked ~ label { color:#d99b18 !important; }
+:root[data-theme="light"] #ertekelesek .review-feedback { color:#167653 !important; }
+:root[data-theme="light"] #ertekelesek .review-feedback.error { color:#c12748 !important; }
+:root[data-theme="light"] #ertekelesek input,
+:root[data-theme="light"] #ertekelesek textarea {
+  background:#fff !important;
+  color:#202638 !important;
+  border:1px solid #cbd2df !important;
+}
+:root[data-theme="light"] #ertekelesek input::placeholder,
+:root[data-theme="light"] #ertekelesek textarea::placeholder { color:#858da0 !important; }
+:root[data-theme="light"] #ertekelesek .review-card {
+  background:#fff !important;
+  color:#202638 !important;
+  border-color:#dce1eb !important;
+}
+
+:root[data-theme="light"] .field label { color:#424b60 !important; }
+:root[data-theme="light"] .field input,
+:root[data-theme="light"] .field select,
+:root[data-theme="light"] .field textarea { background:#f8f9fc !important; color:#202638 !important; border-color:#cbd2df !important; }
+:root[data-theme="light"] .field input::placeholder,
+:root[data-theme="light"] .field textarea::placeholder { color:#858da0 !important; }
+:root[data-theme="light"] .cta { background:linear-gradient(110deg,#fff1f7,#f3f6fb 55%,#effbfc) !important; }
+:root[data-theme="light"] .cta .btn.primary { color:#fff !important; }
+
+
+/* V36 – improve hero strip and statistic contrast in light theme */
+:root[data-theme="light"] #home .hero-service-strip {
+  background:linear-gradient(110deg,#fff7fb 0%,#f2f7ff 100%) !important;
+  border:1px solid #d9ddea !important;
+  color:#30364a !important;
+  box-shadow:0 10px 28px rgba(37,48,72,.10) !important;
+}
+:root[data-theme="light"] #home .hero-service-strip span {
+  color:#30364a !important;
+}
+:root[data-theme="light"] #home .hero-service-strip b {
+  color:#596276 !important;
+}
+:root[data-theme="light"] #home .hero-service-strip i {
+  background:#b43c88 !important;
+  box-shadow:0 0 7px rgba(180,60,136,.35) !important;
+}
+:root[data-theme="light"] #home .stats {
+  background:linear-gradient(105deg,#fff7fb 0%,#f1f6ff 100%) !important;
+  border-color:#dce1eb !important;
+  box-shadow:0 10px 28px rgba(37,48,72,.08) !important;
+  color:#596276 !important;
+}
+:root[data-theme="light"] #home .stats > div + div {
+  border-left-color:#d9deea !important;
+}
+:root[data-theme="light"] #home .stats strong {
+  background:linear-gradient(100deg,#bd347b 0%,#7652bd 55%,#287fa5 100%) !important;
+  -webkit-background-clip:text !important;
+  background-clip:text !important;
+  color:transparent !important;
+  -webkit-text-fill-color:transparent !important;
+  text-shadow:none !important;
+}
+
+</style>
+<script>(function(){const key='palermo-theme';let t='dark';try{t=localStorage.getItem(key)||'dark'}catch(e){}document.documentElement.dataset.theme=t;window.palermoSetTheme=function(v){document.documentElement.dataset.theme=v;try{localStorage.setItem(key,v)}catch(e){}document.querySelectorAll('[data-theme-toggle]').forEach(b=>b.textContent=v==='dark'?'☀ Világos mód':'☾ Sötét mód')};document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('[data-theme-toggle]').forEach(b=>{b.textContent=t==='dark'?'☀ Világos mód':'☾ Sötét mód';b.addEventListener('click',()=>{t=document.documentElement.dataset.theme==='dark'?'light':'dark';window.palermoSetTheme(t)})})})})();</script>
 </head>
 <body>
 <header class="topbar"><div class="wrap nav">
   <a class="brand" href="#home"><img class="brand-logo" src="assets/palermo-logo.webp" alt="Palermo Paints logó"> PALERMO <span class="gradient">PAINTS</span></a>
   <nav class="navlinks" id="navlinks"><a class="active" href="#home">Főoldal</a><a href="#ertekelesek">Értékelések</a><a href="#munkak">Munkáink</a><a href="#szolgaltatasok">Szolgáltatások</a><a href="#arak">Árak</a><a href="#kapcsolat">Kapcsolat</a></nav>
-  <div class="navright"><a class="btn primary small" href="#kapcsolat">AJÁNLATKÉRÉS ↗</a><button class="hamb" id="hamb" aria-label="Menü">☰</button></div>
+  <div class="navright"><button class="theme-toggle" type="button" data-theme-toggle>☀ Világos mód</button><a class="btn primary small" href="#kapcsolat">AJÁNLATKÉRÉS ↗</a><button class="hamb" id="hamb" aria-label="Menü">☰</button></div>
 </div></header>
 <main>
 <section class="hero grid-bg" id="home"><div class="wrap hero-sticky"><div class="hero-copy"><div class="eyebrow">Egyedi megjelenés. Saját stílus.</div><h1 class="display gradient">PALERMO PAINTS</h1><h2 class="display">A TE AUTÓD. A TE SZABÁLYAID.</h2><p>Egyedi autódekoráció és matricázás, kompromisszumok nélkül. A letisztult céges megjelenéstől az igazán feltűnő, személyre szabott dizájnig.</p><div class="hero-actions"><a class="btn primary" href="#referenciak">MUNKÁINK MEGNÉZÉSE ↗</a><a class="btn" href="#kapcsolat">EGYEDI AJÁNLATOT KÉREK</a></div><div class="stats"><div><strong>100%</strong>Egyedi tervezés</div><div><strong>Prémium</strong>Alapanyagok</div><div><strong>Rád szabva</strong>Minden projekt</div></div></div><div class="hero-before-after" id="heroBeforeAfter" aria-label="Autó matricázás előtte és utána"><img class="hero-before" src="assets/hero-before.webp" alt="A jármű matricázás előtt"><div class="hero-after-wrap" id="heroAfterWrap"><img src="assets/hero-after.webp" alt="A jármű egyedi matricázás után"></div><span class="ba-label ba-before">ELŐTTE</span><span class="ba-label ba-after">UTÁNA</span><span class="ba-line" id="heroBaLine"></span><span class="ba-hint">GÖRGESS A VÁLTOZÁSHOZ <span>↓</span></span></div><div class="hero-service-strip" aria-label="Palermo Paints szolgáltatások"><span>AUTÓDEKORÁCIÓ</span><i></i><span>MOTOR</span><i></i><span>HELIKOPTER</span><b>EGYEDI MEGJELENÉS. KOMPROMISSZUMOK NÉLKÜL.</b></div></div></section>
