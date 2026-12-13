@@ -129,6 +129,9 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
   @media(max-width:900px){.hero{min-height:140vh}.hero .hero-sticky{grid-template-columns:1fr 1fr;gap:22px}.hero-copy h1{font-size:clamp(3.1rem,7vw,5rem)}.hero-copy .stats{gap:0}.hero-copy .stats>div{padding:2px 9px}.hero-copy .stats strong{font-size:1.3rem}}
   @media(max-width:700px){.hero{min-height:150vh;padding:0}.hero .hero-sticky{top:72px;height:calc(100svh - 82px);min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:18px;padding-top:8px;padding-bottom:16px}.hero-copy{text-align:center}.hero-copy .eyebrow{font-size:.62rem}.hero-copy h1{font-size:clamp(3rem,13vw,5rem);margin:14px 0 10px}.hero-copy h2{font-size:1rem}.hero-copy p{font-size:.83rem;line-height:1.55;margin:10px auto 14px}.hero-copy .hero-actions{justify-content:center;gap:8px}.hero-copy .hero-actions .btn{font-size:.68rem;padding:10px 13px}.hero-copy .stats{display:none}.hero-before-after{aspect-ratio:16/10;max-height:34svh;border-radius:16px}.ba-label{top:9px;padding:5px 9px;font-size:.58rem}.ba-before{left:9px}.ba-after{right:9px}.ba-hint{bottom:8px;font-size:.52rem;padding:6px 10px}}
   @media(prefers-reduced-motion:reduce){.hero{min-height:100vh}.hero-after-wrap{width:100%!important}.ba-line{display:none}}
+  /* Remove the inherited flex-centering that created a large gap below the sticky header */
+  .hero{display:block!important;justify-content:flex-start!important;padding-top:0!important}
+  .hero .hero-sticky{margin-top:0!important}
   /* Hero layout: keep all Palermo Paints copy together above the before/after visual */
   .hero .hero-sticky{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:clamp(14px,2.2vh,24px);padding-top:10px;padding-bottom:18px}
   .hero-copy{width:100%;text-align:center}
