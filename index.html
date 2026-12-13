@@ -252,6 +252,7 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
 #discord-aktivitas .discord-panel{width:min(650px,100%);margin:0 auto!important}
 @media(max-width:700px){#home.hero{padding:82px 0 22px!important}#home .hero-sticky{gap:14px!important}#home .hero-before-after{width:100%!important;aspect-ratio:16/10!important;border-radius:16px!important}#discord-aktivitas{padding:22px 0 34px!important}}
 </style>
+<style id="palermo-v26-scroll-slider-guard">html,body{max-width:100%;overflow-x:hidden}#home{position:relative;overflow-x:clip!important;overscroll-behavior-x:none}#home .hero-before-after{position:relative;overflow:hidden!important;contain:paint;touch-action:pan-y!important}#home .hero-after-wrap{left:0;right:auto;max-width:100%;overflow:hidden!important;pointer-events:none}#home .hero-after-wrap img{position:absolute;left:0;top:0;width:var(--panel-width,100%);height:100%;max-width:none}#home .ba-line{pointer-events:none}</style>
 </head>
 <body>
 <header class="topbar"><div class="wrap nav">
@@ -438,36 +439,20 @@ document.addEventListener('click', async (event) => {
 
 <script id="hero-scroll-transform">
 (()=>{
-  const panel=document.getElementById('heroBeforeAfter');
-  const reveal=document.getElementById('heroAfterWrap');
-  const line=document.getElementById('heroBaLine');
-  if(!panel||!reveal||!line)return;
-  let dragging=false;
+  const hero=document.getElementById('home'),panel=document.getElementById('heroBeforeAfter'),reveal=document.getElementById('heroAfterWrap'),line=document.getElementById('heroBaLine');
+  if(!hero||!panel||!reveal||!line)return;
+  let dragging=false,dragPointer=null;
   const clamp=(v,min=0,max=100)=>Math.max(min,Math.min(max,v));
-  const setValue=(value)=>{
-    const pct=clamp(value);
-    reveal.style.width=pct+'%';
-    panel.style.setProperty('--panel-width',panel.clientWidth+'px');
-    panel.style.setProperty('--line-position',clamp(pct,4,96)+'%');
-  };
-  const setFromPointer=(event)=>{
-    const rect=panel.getBoundingClientRect();
-    if(!rect.width)return;
-    setValue(((event.clientX-rect.left)/rect.width)*100);
-  };
-  panel.addEventListener('pointerdown',(event)=>{
-    if(event.pointerType==='mouse'&&event.button!==0)return;
-    dragging=true;
-    panel.setPointerCapture?.(event.pointerId);
-    setFromPointer(event);
-  });
-  panel.addEventListener('pointermove',(event)=>{if(dragging)setFromPointer(event);});
-  const stop=()=>{dragging=false;};
-  panel.addEventListener('pointerup',stop);
-  panel.addEventListener('pointercancel',stop);
-  panel.addEventListener('lostpointercapture',stop);
-  if('ResizeObserver'in window)new ResizeObserver(()=>setValue(50)).observe(panel);
-  setValue(50);
+  const setValue=value=>{const pct=clamp(value);reveal.style.width=pct+'%';panel.style.setProperty('--panel-width',panel.clientWidth+'px');panel.style.setProperty('--line-position',pct+'%');line.style.left=pct+'%';};
+  const updateFromScroll=()=>{if(dragging)return;const range=hero.offsetHeight-window.innerHeight;if(range<=0){setValue(100);return;}setValue(clamp(((window.scrollY-hero.offsetTop)/range)*100));};
+  const setFromPointer=event=>{const r=panel.getBoundingClientRect();if(r.width)setValue(((event.clientX-r.left)/r.width)*100);};
+  panel.addEventListener('pointerdown',event=>{if(event.pointerType==='mouse'&&event.button!==0)return;dragging=true;dragPointer=event.pointerId;panel.setPointerCapture?.(event.pointerId);setFromPointer(event);});
+  panel.addEventListener('pointermove',event=>{if(dragging&&event.pointerId===dragPointer)setFromPointer(event);});
+  const stop=event=>{if(event&&dragPointer!==null&&event.pointerId!==dragPointer)return;dragging=false;dragPointer=null;updateFromScroll();};
+  panel.addEventListener('pointerup',stop);panel.addEventListener('pointercancel',stop);panel.addEventListener('lostpointercapture',stop);
+  window.addEventListener('scroll',updateFromScroll,{passive:true});window.addEventListener('resize',updateFromScroll,{passive:true});
+  if('ResizeObserver'in window)new ResizeObserver(()=>{panel.style.setProperty('--panel-width',panel.clientWidth+'px');updateFromScroll();}).observe(panel);
+  panel.style.overscrollBehavior='contain';setValue(0);updateFromScroll();
 })();
 </script>
 
