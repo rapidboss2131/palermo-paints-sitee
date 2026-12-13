@@ -163,6 +163,33 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
 /* Keep the Discord panel snug against the hero section. */
 #discord-aktivitas { padding-top: 0 !important; padding-bottom: 18px !important; }
 </style>
+
+<style id="palermo-hero-space-fill-v13">
+.hero#home { min-height:135vh !important; }
+@media(max-width:900px){.hero#home{min-height:135svh!important}}
+.hero#home .hero-sticky{
+  justify-content:space-between!important;
+  gap:clamp(12px,2vh,22px)!important;
+  padding-top:clamp(10px,2vh,18px)!important;
+  padding-bottom:clamp(14px,2vh,22px)!important;
+}
+.hero-service-strip{
+  width:min(780px,84%); margin:0 auto; display:flex; align-items:center;
+  justify-content:center; flex-wrap:wrap; gap:10px 15px; padding:12px 18px;
+  border:1px solid #ffffff20; border-radius:14px;
+  background:linear-gradient(100deg,#ff3b8610,#39e5f510);
+  color:#e9e9f2; font-size:.66rem; font-weight:800;
+  letter-spacing:.13em; text-align:center; box-shadow:0 8px 26px #0003;
+}
+.hero-service-strip i{width:4px;height:4px;border-radius:50%;background:#39e5f5;box-shadow:0 0 9px #39e5f5}
+.hero-service-strip b{flex-basis:100%;font-size:.58rem;letter-spacing:.16em;color:#aeb2c4;font-weight:700}
+@media(max-width:700px){
+ .hero#home .hero-sticky{justify-content:space-between!important;gap:10px!important;padding-top:8px!important;padding-bottom:14px!important}
+ .hero-service-strip{width:100%;gap:7px 10px;padding:9px 10px;font-size:.55rem;letter-spacing:.08em}
+ .hero-service-strip b{font-size:.5rem;letter-spacing:.1em}
+}
+</style>
+
 </head>
 <body>
 <header class="topbar"><div class="wrap nav">
@@ -171,7 +198,7 @@ section{padding:92px 0}.section-head{margin-bottom:36px}.section-head h2{letter-
   <div class="navright"><a class="btn primary small" href="#kapcsolat">AJÁNLATKÉRÉS ↗</a><button class="hamb" id="hamb" aria-label="Menü">☰</button></div>
 </div></header>
 <main>
-<section class="hero grid-bg" id="home"><div class="wrap hero-sticky"><div class="hero-copy"><div class="eyebrow">Egyedi megjelenés. Saját stílus.</div><h1 class="display gradient">PALERMO PAINTS</h1><h2 class="display">A TE AUTÓD. A TE SZABÁLYAID.</h2><p>Egyedi autódekoráció és matricázás, kompromisszumok nélkül. A letisztult céges megjelenéstől az igazán feltűnő, személyre szabott dizájnig.</p><div class="hero-actions"><a class="btn primary" href="#referenciak">MUNKÁINK MEGNÉZÉSE ↗</a><a class="btn" href="#kapcsolat">EGYEDI AJÁNLATOT KÉREK</a></div><div class="stats"><div><strong>100%</strong>Egyedi tervezés</div><div><strong>Prémium</strong>Alapanyagok</div><div><strong>Rád szabva</strong>Minden projekt</div></div></div><div class="hero-before-after" id="heroBeforeAfter" aria-label="Autó matricázás előtte és utána"><img class="hero-before" src="assets/hero-before.webp" alt="A jármű matricázás előtt"><div class="hero-after-wrap" id="heroAfterWrap"><img src="assets/hero-after.webp" alt="A jármű egyedi matricázás után"></div><span class="ba-label ba-before">ELŐTTE</span><span class="ba-label ba-after">UTÁNA</span><span class="ba-line" id="heroBaLine"></span><span class="ba-hint">GÖRGESS A VÁLTOZÁSHOZ <span>↓</span></span></div></div></section>
+<section class="hero grid-bg" id="home"><div class="wrap hero-sticky"><div class="hero-copy"><div class="eyebrow">Egyedi megjelenés. Saját stílus.</div><h1 class="display gradient">PALERMO PAINTS</h1><h2 class="display">A TE AUTÓD. A TE SZABÁLYAID.</h2><p>Egyedi autódekoráció és matricázás, kompromisszumok nélkül. A letisztult céges megjelenéstől az igazán feltűnő, személyre szabott dizájnig.</p><div class="hero-actions"><a class="btn primary" href="#referenciak">MUNKÁINK MEGNÉZÉSE ↗</a><a class="btn" href="#kapcsolat">EGYEDI AJÁNLATOT KÉREK</a></div><div class="stats"><div><strong>100%</strong>Egyedi tervezés</div><div><strong>Prémium</strong>Alapanyagok</div><div><strong>Rád szabva</strong>Minden projekt</div></div></div><div class="hero-before-after" id="heroBeforeAfter" aria-label="Autó matricázás előtte és utána"><img class="hero-before" src="assets/hero-before.webp" alt="A jármű matricázás előtt"><div class="hero-after-wrap" id="heroAfterWrap"><img src="assets/hero-after.webp" alt="A jármű egyedi matricázás után"></div><span class="ba-label ba-before">ELŐTTE</span><span class="ba-label ba-after">UTÁNA</span><span class="ba-line" id="heroBaLine"></span><span class="ba-hint">GÖRGESS A VÁLTOZÁSHOZ <span>↓</span></span></div><div class="hero-service-strip" aria-label="Palermo Paints szolgáltatások"><span>AUTÓDEKORÁCIÓ</span><i></i><span>MOTOR</span><i></i><span>HELIKOPTER</span><b>EGYEDI MEGJELENÉS. KOMPROMISSZUMOK NÉLKÜL.</b></div></div></section>
 <section id="discord-aktivitas" style="padding:18px 0 30px"><div class="wrap"><div class="discord-panel"><div class="discord-head"><h3>Discord aktivitás</h3><span class="discord-live" id="discordLive">● KAPCSOLÓDÁS</span></div><div class="discord-activity"><div class="discord-game-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h4m-2-2v4m7-1h.01M18 10h.01"/><path d="M7 6h10a4 4 0 0 1 3.9 3.1l1 4.5a2.5 2.5 0 0 1-4.1 2.4l-2.2-1.8H8.4l-2.2 1.8a2.5 2.5 0 0 1-4.1-2.4l1-4.5A4 4 0 0 1 7 6Z"/></svg></div><div class="discord-game-copy"><small id="activityType">Discord-tevékenység</small><strong id="activityName">Adatok betöltése…</strong><p id="activityDetails">Várakozás a Discordra</p><p id="activityState"></p></div></div><span class="discord-updated" id="activityUpdated"></span></div></div></section>
 <section id="munkak"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Amit már megalkottunk</div><h2 class="display">KIEMELT <span class="gradient">MUNKÁINK</span></h2></div><p>Minden autó egy új vászon. Nézd meg néhány látványosabb koncepciónkat és korábbi munkánkat.</p></div>
 <div class="work-shell"><div class="work-grid" id="workGrid">
